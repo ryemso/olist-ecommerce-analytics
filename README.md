@@ -1,5 +1,20 @@
 # Olist E-commerce Analytics
 
+> **Data & Business Analytics** · 2025년 (상세 월 미확인) · 팀 20%
+
+## Project at a glance
+
+| 항목 | 내용 |
+|---|---|
+| 문제 / 접근 | 판매자·고객 유지·배송 운영 분석 및 주문 중복 검증 |
+| 결과 | 재구매 고객 약 1.6%, 상위 10개 카테고리 주문 비중 약 65% (팀 관측 분석) |
+| 기술 | Python · Pandas · Tableau · Statistics |
+| 참여 | 2025년 (상세 월 미확인) · 팀 20% (본인 확인 기준) |
+
+[프로젝트 아카이브](https://ryemso.github.io/Portpolio/#archive) · [직무별 포트폴리오](https://ryemso.github.io/Portpolio/)
+
+---
+
 브라질 전자상거래 플랫폼 Olist의 2016–2018 공개 데이터를 이용해 **Seller 확보, 고객 유지, 배송 운영 문제**를 분석한 팀 프로젝트입니다.
 
 이 저장소는 당시 발표자료와 **복구된 원본 분석 notebook**을 바탕으로, 면접·코드리뷰에서 분석 흐름과 실제 코드를 함께 확인할 수 있도록 재구성했습니다.
